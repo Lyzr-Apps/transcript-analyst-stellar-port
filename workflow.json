@@ -1,0 +1,179 @@
+{
+  "workflow_name": "AI Startup Analysis Platform",
+  "description": "Complete agentic AI startup analysis platform with 12 agents",
+  "version": "1.0.0",
+  "created_at": "2026-01-14T14:20:00Z",
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Startup Transcript Input",
+      "nodeCategory": "input",
+      "position": {"x": 100, "y": 300}
+    },
+    {
+      "id": "analysis_orchestrator",
+      "type": "Agent",
+      "label": "Analysis Orchestrator",
+      "nodeCategory": "agent",
+      "agent_id": "6967a949f038ff7259fe2950",
+      "agent_name": "Analysis Orchestrator",
+      "position": {"x": 400, "y": 300}
+    },
+    {
+      "id": "market_positioning",
+      "type": "Agent",
+      "label": "Market Positioning Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a831f038ff7259fe293c",
+      "agent_name": "Market Positioning Analyst",
+      "position": {"x": 400, "y": 500}
+    },
+    {
+      "id": "technical_architecture",
+      "type": "Agent",
+      "label": "Technical Architecture Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a846f038ff7259fe293d",
+      "agent_name": "Technical Architecture Analyst",
+      "position": {"x": 550, "y": 500}
+    },
+    {
+      "id": "business_model",
+      "type": "Agent",
+      "label": "Business Model Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a85c55d255804bb16ca4",
+      "agent_name": "Business Model Analyst",
+      "position": {"x": 700, "y": 500}
+    },
+    {
+      "id": "enterprise_readiness",
+      "type": "Agent",
+      "label": "Enterprise Readiness Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a87cf038ff7259fe2941",
+      "agent_name": "Enterprise Readiness Analyst",
+      "position": {"x": 850, "y": 500}
+    },
+    {
+      "id": "team_leadership",
+      "type": "Agent",
+      "label": "Team & Leadership Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a89555d255804bb16ca5",
+      "agent_name": "Team & Leadership Analyst",
+      "position": {"x": 1000, "y": 500}
+    },
+    {
+      "id": "risk_assessment",
+      "type": "Agent",
+      "label": "Risk Assessment Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a8acf038ff7259fe2945",
+      "agent_name": "Risk Assessment Analyst",
+      "position": {"x": 400, "y": 650}
+    },
+    {
+      "id": "innovation_ip",
+      "type": "Agent",
+      "label": "Innovation & IP Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a8cff038ff7259fe2946",
+      "agent_name": "Innovation & IP Analyst",
+      "position": {"x": 550, "y": 650}
+    },
+    {
+      "id": "customer_value",
+      "type": "Agent",
+      "label": "Customer Value Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a8e8f038ff7259fe2947",
+      "agent_name": "Customer Value Analyst",
+      "position": {"x": 700, "y": 650}
+    },
+    {
+      "id": "financial_viability",
+      "type": "Agent",
+      "label": "Financial Viability Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a906f038ff7259fe2948",
+      "agent_name": "Financial Viability Analyst",
+      "position": {"x": 850, "y": 650}
+    },
+    {
+      "id": "strategic_fit",
+      "type": "Agent",
+      "label": "Strategic Fit Analyst",
+      "nodeCategory": "agent",
+      "agent_id": "6967a922f038ff7259fe294c",
+      "agent_name": "Strategic Fit Analyst",
+      "position": {"x": 1000, "y": 650}
+    },
+    {
+      "id": "synthesis_report",
+      "type": "Agent",
+      "label": "Synthesis & Report Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6967a96755d255804bb16cb5",
+      "agent_name": "Synthesis & Report Agent",
+      "position": {"x": 700, "y": 300}
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Analysis Report Output",
+      "nodeCategory": "end",
+      "position": {"x": 1000, "y": 300}
+    }
+  ],
+  "edges": [
+    {"source": "input_node", "target": "analysis_orchestrator"},
+    {"source": "analysis_orchestrator", "target": "market_positioning"},
+    {"source": "analysis_orchestrator", "target": "technical_architecture"},
+    {"source": "analysis_orchestrator", "target": "business_model"},
+    {"source": "analysis_orchestrator", "target": "enterprise_readiness"},
+    {"source": "analysis_orchestrator", "target": "team_leadership"},
+    {"source": "analysis_orchestrator", "target": "risk_assessment"},
+    {"source": "analysis_orchestrator", "target": "innovation_ip"},
+    {"source": "analysis_orchestrator", "target": "customer_value"},
+    {"source": "analysis_orchestrator", "target": "financial_viability"},
+    {"source": "analysis_orchestrator", "target": "strategic_fit"},
+    {"source": "analysis_orchestrator", "target": "synthesis_report"},
+    {"source": "synthesis_report", "target": "output_node"}
+  ],
+  "agents": {
+    "manager": {
+      "agent_id": "6967a949f038ff7259fe2950",
+      "name": "Analysis Orchestrator",
+      "role": "manager",
+      "manages": [
+        "6967a831f038ff7259fe293c",
+        "6967a846f038ff7259fe293d",
+        "6967a85c55d255804bb16ca4",
+        "6967a87cf038ff7259fe2941",
+        "6967a89555d255804bb16ca5",
+        "6967a8acf038ff7259fe2945",
+        "6967a8cff038ff7259fe2946",
+        "6967a8e8f038ff7259fe2947",
+        "6967a906f038ff7259fe2948",
+        "6967a922f038ff7259fe294c"
+      ]
+    },
+    "sub_agents": [
+      {"agent_id": "6967a831f038ff7259fe293c", "name": "Market Positioning Analyst"},
+      {"agent_id": "6967a846f038ff7259fe293d", "name": "Technical Architecture Analyst"},
+      {"agent_id": "6967a85c55d255804bb16ca4", "name": "Business Model Analyst"},
+      {"agent_id": "6967a87cf038ff7259fe2941", "name": "Enterprise Readiness Analyst"},
+      {"agent_id": "6967a89555d255804bb16ca5", "name": "Team & Leadership Analyst"},
+      {"agent_id": "6967a8acf038ff7259fe2945", "name": "Risk Assessment Analyst"},
+      {"agent_id": "6967a8cff038ff7259fe2946", "name": "Innovation & IP Analyst"},
+      {"agent_id": "6967a8e8f038ff7259fe2947", "name": "Customer Value Analyst"},
+      {"agent_id": "6967a906f038ff7259fe2948", "name": "Financial Viability Analyst"},
+      {"agent_id": "6967a922f038ff7259fe294c", "name": "Strategic Fit Analyst"}
+    ],
+    "independent": [
+      {"agent_id": "6967a96755d255804bb16cb5", "name": "Synthesis & Report Agent"}
+    ]
+  }
+}

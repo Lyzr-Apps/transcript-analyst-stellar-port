@@ -1,0 +1,115 @@
+{
+  "workflow_status": "complete",
+  "total_agents": 12,
+  "agents_created": 12,
+  "creation_timestamp": "2026-01-14T14:29:00Z",
+  "agents": {
+    "Analysis Orchestrator": {
+      "agent_id": "6967a949f038ff7259fe2950",
+      "type": "manager",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "manages": [
+        "6967a831f038ff7259fe293c",
+        "6967a846f038ff7259fe293d",
+        "6967a85c55d255804bb16ca4",
+        "6967a87cf038ff7259fe2941",
+        "6967a89555d255804bb16ca5",
+        "6967a8acf038ff7259fe2945",
+        "6967a8cff038ff7259fe2946",
+        "6967a8e8f038ff7259fe2947",
+        "6967a906f038ff7259fe2948",
+        "6967a922f038ff7259fe294c"
+      ]
+    },
+    "Market Positioning Analyst": {
+      "agent_id": "6967a831f038ff7259fe293c",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/market_positioning_analyst_response.json"
+    },
+    "Technical Architecture Analyst": {
+      "agent_id": "6967a846f038ff7259fe293d",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/technical_architecture_analyst_response.json"
+    },
+    "Business Model Analyst": {
+      "agent_id": "6967a85c55d255804bb16ca4",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/business_model_analyst_response.json"
+    },
+    "Enterprise Readiness Analyst": {
+      "agent_id": "6967a87cf038ff7259fe2941",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/enterprise_readiness_analyst_response.json"
+    },
+    "Team & Leadership Analyst": {
+      "agent_id": "6967a89555d255804bb16ca5",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/team_leadership_analyst_response.json"
+    },
+    "Risk Assessment Analyst": {
+      "agent_id": "6967a8acf038ff7259fe2945",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/risk_assessment_analyst_response.json"
+    },
+    "Innovation & IP Analyst": {
+      "agent_id": "6967a8cff038ff7259fe2946",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/innovation_ip_analyst_response.json"
+    },
+    "Customer Value Analyst": {
+      "agent_id": "6967a8e8f038ff7259fe2947",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/customer_value_analyst_response.json"
+    },
+    "Financial Viability Analyst": {
+      "agent_id": "6967a906f038ff7259fe2948",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/financial_viability_analyst_response.json"
+    },
+    "Strategic Fit Analyst": {
+      "agent_id": "6967a922f038ff7259fe294c",
+      "type": "sub-agent",
+      "status": "created",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "response_schema": "response_schemas/strategic_fit_analyst_response.json"
+    },
+    "Synthesis & Report Agent": {
+      "agent_id": "6967a96755d255804bb16cb5",
+      "type": "independent",
+      "status": "created",
+      "provider": "Anthropic",
+      "model": "claude-sonnet-4-5",
+      "response_schema": "response_schemas/synthesis_report_agent_response.json"
+    }
+  }
+}

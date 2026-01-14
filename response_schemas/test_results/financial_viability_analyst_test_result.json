@@ -1,0 +1,68 @@
+{
+  "agent_name": "Financial Viability Analyst",
+  "agent_id": "6967a906f038ff7259fe2948",
+  "test_message": "Analyze financials: Series A funded with $8M runway, 18 months cash. ARR growing 20% month-over-month. Burn rate $450K monthly. Customer acquisition cost $25K, lifetime value $180K. 50 enterprise customers at $5K-$15K monthly.",
+  "expected_purpose": "sub_agent",
+  "timestamp": "2026-01-14T14:40:42.600736",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "funding_status": {
+        "funding_rounds": [
+          "Series A"
+        ],
+        "total_capital_raised": "$8M",
+        "key_investors": [],
+        "funding_adequacy_score": 0.8
+      },
+      "burn_rate_analysis": {
+        "burn_indicators": [
+          "Monthly burn rate: $450K",
+          "18 months runway"
+        ],
+        "runway_estimate": "18 months",
+        "spending_efficiency_score": 0.7
+      },
+      "revenue_traction": {
+        "revenue_status": "ARR growing 20% MoM",
+        "growth_metrics": [
+          "20% monthly ARR growth",
+          "50 enterprise customers",
+          "Monthly revenue per customer: $5K-$15K"
+        ],
+        "customer_acquisition": "Customer acquisition cost: $25K; Lifetime value: $180K",
+        "traction_score": 0.85
+      },
+      "financial_sustainability": {
+        "path_to_profitability": "High ARR growth and strong LTV/CAC ratio support eventual profitability; however, current burn and cash position indicate continued investment required.",
+        "unit_economics": "LTV/CAC ratio is 7.2, indicating efficient customer acquisition; gross margins not provided but assumed strong for enterprise SaaS.",
+        "sustainability_score": 0.8
+      },
+      "financial_health_score": 0.8,
+      "financial_strengths": [
+        "Strong runway (18 months)",
+        "High ARR growth (20% MoM)",
+        "Healthy LTV/CAC ratio (7.2)",
+        "Enterprise customer base with high ARPU"
+      ],
+      "financial_risks": [
+        "High monthly burn ($450K)",
+        "Relatively high CAC ($25K), possibly requiring continued upfront investment",
+        "Dependence on maintaining growth rate"
+      ],
+      "recommendations": [
+        "Monitor and optimize CAC to ensure scalability as market matures",
+        "Explore opportunities to upsell/cross-sell within enterprise accounts to increase customer LTV",
+        "Begin strategic planning for next funding round within 9-12 months to maintain operating runway",
+        "Track and improve gross margins to accelerate path to profitability"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Financial Viability Analyst",
+      "timestamp": "2024-06-06T03:49:19Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"funding_status\": {\n      \"funding_rounds\": [\"Series A\"],\n      \"total_capital_raised\": \"$8M\",\n      \"key_investors\": [],\n      \"funding_adequacy_score\": 0.8\n    },\n    \"burn_rate_analysis\": {\n      \"burn_indicators\": [\"Monthly burn rate: $450K\", \"18 months runway\"],\n      \"runway_estimate\": \"18 months\",\n      \"spending_efficiency_score\": 0.7\n    },\n    \"revenue_traction\": {\n      \"revenue_status\": \"ARR growing 20% MoM\",\n      \"growth_metrics\": [\"20% monthly ARR growth\", \"50 enterprise customers\", \"Monthly revenue per customer: $5K-$15K\"],\n      \"customer_acquisition\": \"Customer acquisition cost: $25K; Lifetime value: $180K\",\n      \"traction_score\": 0.85\n    },\n    \"financial_sustainability\": {\n      \"path_to_profitability\": \"High ARR growth and strong LTV/CAC ratio support eventual profitability; however, current burn and cash position indicate continued investment required.\",\n      \"unit_economics\": \"LTV/CAC ratio is 7.2, indicating efficient customer acquisition; gross margins not provided but assumed strong for enterprise SaaS.\",\n      \"sustainability_score\": 0.8\n    },\n    \"financial_health_score\": 0.8,\n    \"financial_strengths\": [\n      \"Strong runway (18 months)\",\n      \"High ARR growth (20% MoM)\",\n      \"Healthy LTV/CAC ratio (7.2)\",\n      \"Enterprise customer base with high ARPU\"\n    ],\n    \"financial_risks\": [\n      \"High monthly burn ($450K)\",\n      \"Relatively high CAC ($25K), possibly requiring continued upfront investment\",\n      \"Dependence on maintaining growth rate\"\n    ],\n    \"recommendations\": [\n      \"Monitor and optimize CAC to ensure scalability as market matures\",\n      \"Explore opportunities to upsell/cross-sell within enterprise accounts to increase customer LTV\",\n      \"Begin strategic planning for next funding round within 9-12 months to maintain operating runway\",\n      \"Track and improve gross margins to accelerate path to profitability\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Financial Viability Analyst\",\n    \"timestamp\": \"2024-06-06T03:49:19Z\"\n  }\n}"
+}

@@ -1,0 +1,100 @@
+{
+  "agent_name": "Team & Leadership Analyst",
+  "agent_id": "6967a89555d255804bb16ca5",
+  "test_message": "Analyze team: Founded by former Salesforce AI engineers with 15 years experience. CTO published papers on multi-agent systems. Team of 25 including 10 ML engineers. Advisory board includes former Salesforce VP of AI.",
+  "expected_purpose": "sub_agent",
+  "timestamp": "2026-01-14T14:40:04.708341",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "founder_analysis": {
+        "founders": [
+          {
+            "background": "Former Salesforce AI engineers",
+            "prior_experience": [
+              "15 years in AI engineering",
+              "Enterprise software development",
+              "Leadership roles at Salesforce"
+            ],
+            "expertise_areas": [
+              "Artificial Intelligence",
+              "Enterprise SaaS",
+              "Team Leadership"
+            ]
+          },
+          {
+            "background": "CTO with academic and industry AI experience",
+            "prior_experience": [
+              "Academic research",
+              "Paper publication on multi-agent systems",
+              "AI engineering roles"
+            ],
+            "expertise_areas": [
+              "Multi-agent systems",
+              "Machine Learning",
+              "Research & Development"
+            ]
+          }
+        ],
+        "founder_strength_score": 9.5
+      },
+      "team_composition": {
+        "team_size": "25",
+        "key_roles": [
+          "CTO",
+          "Machine Learning Engineers",
+          "Advisory Board (ex-Salesforce VP of AI)"
+        ],
+        "skill_diversity": [
+          "AI engineering",
+          "Machine Learning R&D",
+          "Enterprise SaaS",
+          "Leadership",
+          "Advisory/Industry Expertise"
+        ],
+        "team_maturity_score": 8.5
+      },
+      "domain_expertise": {
+        "industry_experience": [
+          "Enterprise AI",
+          "SaaS platforms",
+          "AI-driven business solutions"
+        ],
+        "technical_expertise": [
+          "Machine Learning",
+          "Multi-agent systems",
+          "AI Infrastructure"
+        ],
+        "domain_knowledge_score": 9.0
+      },
+      "leadership_capabilities": {
+        "vision_clarity": "Clear focus on enterprise AI and leveraging deep technical experience for market solutions",
+        "execution_track_record": "Strong history with prior Salesforce experience and published research, advisory support from industry leader",
+        "leadership_score": 9.0
+      },
+      "team_strengths": [
+        "Deep enterprise AI experience",
+        "Strong technical leadership",
+        "Academic research credibility",
+        "Diverse ML engineering talent",
+        "Robust advisory network"
+      ],
+      "team_gaps": [
+        "Potential gaps in go-to-market and commercial roles if not present",
+        "May require more experience in rapid product scaling or customer acquisition"
+      ],
+      "recommendations": [
+        "Consider bolstering go-to-market and commercialization expertise within the core team",
+        "Enhance customer-facing leadership (e.g., experienced CPO or CRO)",
+        "Continue building partnerships to accelerate adoption in enterprise verticals"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Team & Leadership Analyst",
+      "timestamp": "2024-06-28T13:37:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"founder_analysis\": {\n      \"founders\": [\n        {\n          \"background\": \"Former Salesforce AI engineers\",\n          \"prior_experience\": [\"15 years in AI engineering\", \"Enterprise software development\", \"Leadership roles at Salesforce\"],\n          \"expertise_areas\": [\"Artificial Intelligence\", \"Enterprise SaaS\", \"Team Leadership\"]\n        },\n        {\n          \"background\": \"CTO with academic and industry AI experience\",\n          \"prior_experience\": [\"Academic research\", \"Paper publication on multi-agent systems\", \"AI engineering roles\"],\n          \"expertise_areas\": [\"Multi-agent systems\", \"Machine Learning\", \"Research & Development\"]\n        }\n      ],\n      \"founder_strength_score\": 9.5\n    },\n    \"team_composition\": {\n      \"team_size\": \"25\",\n      \"key_roles\": [\"CTO\", \"Machine Learning Engineers\", \"Advisory Board (ex-Salesforce VP of AI)\"],\n      \"skill_diversity\": [\"AI engineering\", \"Machine Learning R&D\", \"Enterprise SaaS\", \"Leadership\", \"Advisory/Industry Expertise\"],\n      \"team_maturity_score\": 8.5\n    },\n    \"domain_expertise\": {\n      \"industry_experience\": [\"Enterprise AI\", \"SaaS platforms\", \"AI-driven business solutions\"],\n      \"technical_expertise\": [\"Machine Learning\", \"Multi-agent systems\", \"AI Infrastructure\"],\n      \"domain_knowledge_score\": 9.0\n    },\n    \"leadership_capabilities\": {\n      \"vision_clarity\": \"Clear focus on enterprise AI and leveraging deep technical experience for market solutions\",\n      \"execution_track_record\": \"Strong history with prior Salesforce experience and published research, advisory support from industry leader\",\n      \"leadership_score\": 9.0\n    },\n    \"team_strengths\": [\n      \"Deep enterprise AI experience\",\n      \"Strong technical leadership\",\n      \"Academic research credibility\",\n      \"Diverse ML engineering talent\",\n      \"Robust advisory network\"\n    ],\n    \"team_gaps\": [\n      \"Potential gaps in go-to-market and commercial roles if not present\",\n      \"May require more experience in rapid product scaling or customer acquisition\"\n    ],\n    \"recommendations\": [\n      \"Consider bolstering go-to-market and commercialization expertise within the core team\",\n      \"Enhance customer-facing leadership (e.g., experienced CPO or CRO)\",\n      \"Continue building partnerships to accelerate adoption in enterprise verticals\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Team & Leadership Analyst\",\n    \"timestamp\": \"2024-06-28T13:37:00Z\"\n  }\n}"
+}

@@ -1,0 +1,233 @@
+{
+  "agent_name": "Innovation & IP Analyst",
+  "agent_id": "6967a8cff038ff7259fe2946",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates proprietary technology, innovation differentiation, and IP positioning",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "proprietary_technology": {
+        "technology_claims": [
+          "string"
+        ],
+        "uniqueness_factors": [
+          "string"
+        ],
+        "proprietary_score": "number"
+      },
+      "innovation_differentiation": {
+        "innovative_features": [
+          "string"
+        ],
+        "differentiation_level": "string",
+        "innovation_score": "number"
+      },
+      "intellectual_property": {
+        "patents": [
+          "string"
+        ],
+        "trade_secrets": [
+          "string"
+        ],
+        "trademarks": [
+          "any"
+        ],
+        "ip_strength_score": "number"
+      },
+      "competitive_moats": {
+        "technological_barriers": [
+          "string"
+        ],
+        "defensibility_score": "number"
+      },
+      "rd_capabilities": {
+        "research_areas": [
+          "string"
+        ],
+        "innovation_pipeline": [
+          "string"
+        ],
+        "rd_strength_score": "number"
+      },
+      "key_innovations": [
+        "string"
+      ],
+      "ip_risks": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "proprietary_technology": {
+        "technology_claims": [
+          "Proprietary contextual memory system (patent pending)",
+          "Custom fine-tuning approach for sales conversations",
+          "Unique multi-agent coordination algorithm",
+          "Trade secrets around preference learning"
+        ],
+        "uniqueness_factors": [
+          "Contextual memory system claimed to be proprietary and patentable",
+          "Specialization in sales conversation fine-tuning not commodity",
+          "Distinctive method for coordinating multiple agents",
+          "Confidential techniques for learning user preferences"
+        ],
+        "proprietary_score": 0.85
+      },
+      "innovation_differentiation": {
+        "innovative_features": [
+          "Contextual memory specifically adapted for conversational AI",
+          "Custom fine-tuning surpassing generic LLM adaptation",
+          "Multi-agent interaction strategy",
+          "Undisclosed mechanisms for preference learning"
+        ],
+        "differentiation_level": "high",
+        "innovation_score": 0.9
+      },
+      "intellectual_property": {
+        "patents": [
+          "Contextual memory system (pending)"
+        ],
+        "trade_secrets": [
+          "Algorithms and workflows for preference learning"
+        ],
+        "trademarks": [],
+        "ip_strength_score": 0.8
+      },
+      "competitive_moats": {
+        "technological_barriers": [
+          "Novel memory and contextualization approach",
+          "Complexity and confidentiality of preference learning",
+          "Unique agent coordination methodology"
+        ],
+        "defensibility_score": 0.78
+      },
+      "rd_capabilities": {
+        "research_areas": [
+          "Conversational AI adaptations for sales",
+          "Agent architecture and orchestration",
+          "Preference learning algorithms"
+        ],
+        "innovation_pipeline": [
+          "Contextual memory development and patent prosecution",
+          "Expansion of multi-agent framework",
+          "Iterative advancements in fine-tuning and preference learning"
+        ],
+        "rd_strength_score": 0.82
+      },
+      "key_innovations": [
+        "Proprietary contextual memory system for enhanced conversational context retention",
+        "Sales-specific custom LLM fine-tuning workflows",
+        "Advanced multi-agent coordination framework"
+      ],
+      "ip_risks": [
+        "Pending patent not yet granted, may face prior art challenge",
+        "Potential for reverse engineering of trade secrets if not securely guarded",
+        "Competitors may develop alternative contextual memory techniques"
+      ],
+      "recommendations": [
+        "Monitor patent prosecution closely and perform ongoing FTO analysis",
+        "Implement robust protection for trade secrets (employee NDAs, internal access controls)",
+        "Continue R&D to maintain lead in preference learning and agent coordination",
+        "Pursue additional filings to broaden and reinforce IP position"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Innovation & IP Analyst",
+      "timestamp": "2024-06-18T16:37:13Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-14T14:40:25.047193",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "proprietary_technology": {
+        "technology_claims": [
+          "Proprietary contextual memory system (patent pending)",
+          "Custom fine-tuning approach for sales conversations",
+          "Unique multi-agent coordination algorithm",
+          "Trade secrets around preference learning"
+        ],
+        "uniqueness_factors": [
+          "Contextual memory system claimed to be proprietary and patentable",
+          "Specialization in sales conversation fine-tuning not commodity",
+          "Distinctive method for coordinating multiple agents",
+          "Confidential techniques for learning user preferences"
+        ],
+        "proprietary_score": 0.85
+      },
+      "innovation_differentiation": {
+        "innovative_features": [
+          "Contextual memory specifically adapted for conversational AI",
+          "Custom fine-tuning surpassing generic LLM adaptation",
+          "Multi-agent interaction strategy",
+          "Undisclosed mechanisms for preference learning"
+        ],
+        "differentiation_level": "high",
+        "innovation_score": 0.9
+      },
+      "intellectual_property": {
+        "patents": [
+          "Contextual memory system (pending)"
+        ],
+        "trade_secrets": [
+          "Algorithms and workflows for preference learning"
+        ],
+        "trademarks": [],
+        "ip_strength_score": 0.8
+      },
+      "competitive_moats": {
+        "technological_barriers": [
+          "Novel memory and contextualization approach",
+          "Complexity and confidentiality of preference learning",
+          "Unique agent coordination methodology"
+        ],
+        "defensibility_score": 0.78
+      },
+      "rd_capabilities": {
+        "research_areas": [
+          "Conversational AI adaptations for sales",
+          "Agent architecture and orchestration",
+          "Preference learning algorithms"
+        ],
+        "innovation_pipeline": [
+          "Contextual memory development and patent prosecution",
+          "Expansion of multi-agent framework",
+          "Iterative advancements in fine-tuning and preference learning"
+        ],
+        "rd_strength_score": 0.82
+      },
+      "key_innovations": [
+        "Proprietary contextual memory system for enhanced conversational context retention",
+        "Sales-specific custom LLM fine-tuning workflows",
+        "Advanced multi-agent coordination framework"
+      ],
+      "ip_risks": [
+        "Pending patent not yet granted, may face prior art challenge",
+        "Potential for reverse engineering of trade secrets if not securely guarded",
+        "Competitors may develop alternative contextual memory techniques"
+      ],
+      "recommendations": [
+        "Monitor patent prosecution closely and perform ongoing FTO analysis",
+        "Implement robust protection for trade secrets (employee NDAs, internal access controls)",
+        "Continue R&D to maintain lead in preference learning and agent coordination",
+        "Pursue additional filings to broaden and reinforce IP position"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Innovation & IP Analyst",
+      "timestamp": "2024-06-18T16:37:13Z"
+    }
+  },
+  "test_passed": true
+}

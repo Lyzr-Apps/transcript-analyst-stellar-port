@@ -1,0 +1,231 @@
+{
+  "agent_name": "Enterprise Readiness Analyst",
+  "agent_id": "6967a87cf038ff7259fe2941",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates security, compliance, integration readiness, and enterprise deployment maturity",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "security_posture": {
+        "security_features": [
+          "string"
+        ],
+        "data_protection": [
+          "string"
+        ],
+        "authentication_methods": [
+          "string"
+        ],
+        "security_score": "number"
+      },
+      "compliance_capabilities": {
+        "certifications": [
+          "string"
+        ],
+        "compliance_standards": [
+          "string"
+        ],
+        "compliance_readiness_score": "number",
+        "gaps": [
+          "any"
+        ]
+      },
+      "integration_readiness": {
+        "api_capabilities": [
+          "string"
+        ],
+        "third_party_integrations": [
+          "string"
+        ],
+        "integration_score": "number"
+      },
+      "deployment_maturity": {
+        "deployment_options": [
+          "string"
+        ],
+        "enterprise_features": [
+          "string"
+        ],
+        "maturity_score": "number"
+      },
+      "enterprise_readiness_score": "number",
+      "key_strengths": [
+        "string"
+      ],
+      "adoption_barriers": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "security_posture": {
+        "security_features": [
+          "Role-based access control (RBAC)",
+          "Single sign-on (SSO)",
+          "Enterprise-grade authentication",
+          "Data encryption at rest and in transit"
+        ],
+        "data_protection": [
+          "Encryption at rest",
+          "Encryption in transit",
+          "Data segregation for multi-tenancy"
+        ],
+        "authentication_methods": [
+          "Single sign-on (SSO)",
+          "OAuth",
+          "SAML"
+        ],
+        "security_score": 9.0
+      },
+      "compliance_capabilities": {
+        "certifications": [
+          "SOC 2 Type II"
+        ],
+        "compliance_standards": [
+          "GDPR"
+        ],
+        "compliance_readiness_score": 9.5,
+        "gaps": []
+      },
+      "integration_readiness": {
+        "api_capabilities": [
+          "RESTful API",
+          "Webhooks",
+          "OAuth 2.0 support"
+        ],
+        "third_party_integrations": [
+          "Salesforce",
+          "HubSpot",
+          "Other major CRM platforms"
+        ],
+        "integration_score": 9.0
+      },
+      "deployment_maturity": {
+        "deployment_options": [
+          "Cloud SaaS"
+        ],
+        "enterprise_features": [
+          "Role-based access control",
+          "Single sign-on",
+          "Audit logs",
+          "Customizable permissions",
+          "Service level agreements (SLAs)"
+        ],
+        "maturity_score": 9.5
+      },
+      "enterprise_readiness_score": 9.3,
+      "key_strengths": [
+        "Strong security and compliance posture (SOC 2 Type II, GDPR)",
+        "Robust integrations with leading CRM systems",
+        "Support for SSO and RBAC",
+        "Proven deployment with Fortune 500 companies"
+      ],
+      "adoption_barriers": [
+        "Limited deployment flexibility if only available as SaaS",
+        "Potential customization limitations for highly regulated sectors"
+      ],
+      "recommendations": [
+        "Maintain up-to-date compliance certifications for evolving standards",
+        "Expand deployment options (e.g., hybrid or on-prem for highly regulated industries)",
+        "Enhance auditing and reporting for stricter regulatory environments"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Enterprise Readiness Analyst",
+      "timestamp": "2024-06-15T18:54:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-14T14:39:55.736463",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "security_posture": {
+        "security_features": [
+          "Role-based access control (RBAC)",
+          "Single sign-on (SSO)",
+          "Enterprise-grade authentication",
+          "Data encryption at rest and in transit"
+        ],
+        "data_protection": [
+          "Encryption at rest",
+          "Encryption in transit",
+          "Data segregation for multi-tenancy"
+        ],
+        "authentication_methods": [
+          "Single sign-on (SSO)",
+          "OAuth",
+          "SAML"
+        ],
+        "security_score": 9.0
+      },
+      "compliance_capabilities": {
+        "certifications": [
+          "SOC 2 Type II"
+        ],
+        "compliance_standards": [
+          "GDPR"
+        ],
+        "compliance_readiness_score": 9.5,
+        "gaps": []
+      },
+      "integration_readiness": {
+        "api_capabilities": [
+          "RESTful API",
+          "Webhooks",
+          "OAuth 2.0 support"
+        ],
+        "third_party_integrations": [
+          "Salesforce",
+          "HubSpot",
+          "Other major CRM platforms"
+        ],
+        "integration_score": 9.0
+      },
+      "deployment_maturity": {
+        "deployment_options": [
+          "Cloud SaaS"
+        ],
+        "enterprise_features": [
+          "Role-based access control",
+          "Single sign-on",
+          "Audit logs",
+          "Customizable permissions",
+          "Service level agreements (SLAs)"
+        ],
+        "maturity_score": 9.5
+      },
+      "enterprise_readiness_score": 9.3,
+      "key_strengths": [
+        "Strong security and compliance posture (SOC 2 Type II, GDPR)",
+        "Robust integrations with leading CRM systems",
+        "Support for SSO and RBAC",
+        "Proven deployment with Fortune 500 companies"
+      ],
+      "adoption_barriers": [
+        "Limited deployment flexibility if only available as SaaS",
+        "Potential customization limitations for highly regulated sectors"
+      ],
+      "recommendations": [
+        "Maintain up-to-date compliance certifications for evolving standards",
+        "Expand deployment options (e.g., hybrid or on-prem for highly regulated industries)",
+        "Enhance auditing and reporting for stricter regulatory environments"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Enterprise Readiness Analyst",
+      "timestamp": "2024-06-15T18:54:00Z"
+    }
+  },
+  "test_passed": true
+}

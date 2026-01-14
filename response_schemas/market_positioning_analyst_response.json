@@ -1,0 +1,169 @@
+{
+  "agent_name": "Market Positioning Analyst",
+  "agent_id": "6967a831f038ff7259fe293c",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes competitive positioning, market differentiation, and USPs against existing AI solutions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "competitive_landscape": {
+        "direct_competitors": [
+          "string"
+        ],
+        "indirect_competitors": [
+          "string"
+        ],
+        "market_category": "string"
+      },
+      "differentiation_factors": [
+        {
+          "factor": "string",
+          "strength": "string",
+          "description": "string"
+        }
+      ],
+      "unique_selling_propositions": [
+        "string"
+      ],
+      "market_positioning": {
+        "target_segment": "string",
+        "positioning_strategy": "string",
+        "market_fit_score": "number"
+      },
+      "key_insights": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "competitive_landscape": {
+        "direct_competitors": [
+          "Apollo.io",
+          "Outreach.io",
+          "Lavender AI",
+          "Regie.ai",
+          "Drift"
+        ],
+        "indirect_competitors": [
+          "HubSpot Sales Hub",
+          "Salesforce Einstein",
+          "Conversica"
+        ],
+        "market_category": "AI-powered sales enablement platforms"
+      },
+      "differentiation_factors": [
+        {
+          "factor": "Multi-agent architecture combining GPT-4 and custom-trained models",
+          "strength": "high",
+          "description": "Integrates state-of-the-art LLMs with purpose-built models to deliver specialized sales automation tasks."
+        },
+        {
+          "factor": "Proprietary contextual memory system",
+          "strength": "high",
+          "description": "System learns and adapts to customer preferences over time, leading to more personalized and effective outreach than typical single-interaction solutions."
+        },
+        {
+          "factor": "Full-cycle sales automation (lead qualification, outreach, scheduling)",
+          "strength": "medium",
+          "description": "End-to-end functionality is increasingly standard but combining it with deep contextual memory is rare."
+        }
+      ],
+      "unique_selling_propositions": [
+        "Personalized customer engagement through dynamic contextual memory",
+        "Autonomous performance across the entire sales funnel with multi-agent coordination",
+        "Increased conversion through adaptive, data-driven outreach and follow-up"
+      ],
+      "market_positioning": {
+        "target_segment": "B2B sales teams in mid-market and enterprise organizations seeking scalable outreach and improved conversion rates",
+        "positioning_strategy": "Positioned as an intelligent co-pilot and automation engine enhancing traditional SDR teams, with a focus on learning and personalization over time to maximize revenue impact",
+        "market_fit_score": 8.5
+      },
+      "key_insights": [
+        "The contextual memory feature is a clear differentiator versus rule-based and static outbound AI tools.",
+        "Successful market entry will rely on clearly communicating the compounding ROI of learning customer preferences."
+      ],
+      "recommendations": [
+        "Highlight quantifiable improvements in sales KPIs (engagement, win rate) driven by contextual memory in case studies and demos to build market trust.",
+        "Pursue integrations with major CRM systems for frictionless workflow adoption.",
+        "Leverage partnerships with SDR agencies or sales consultancies to accelerate customer acquisition and feedback loops."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Market Positioning Analyst",
+      "timestamp": "2024-06-13T20:29:41Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-14T14:39:25.819973",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "competitive_landscape": {
+        "direct_competitors": [
+          "Apollo.io",
+          "Outreach.io",
+          "Lavender AI",
+          "Regie.ai",
+          "Drift"
+        ],
+        "indirect_competitors": [
+          "HubSpot Sales Hub",
+          "Salesforce Einstein",
+          "Conversica"
+        ],
+        "market_category": "AI-powered sales enablement platforms"
+      },
+      "differentiation_factors": [
+        {
+          "factor": "Multi-agent architecture combining GPT-4 and custom-trained models",
+          "strength": "high",
+          "description": "Integrates state-of-the-art LLMs with purpose-built models to deliver specialized sales automation tasks."
+        },
+        {
+          "factor": "Proprietary contextual memory system",
+          "strength": "high",
+          "description": "System learns and adapts to customer preferences over time, leading to more personalized and effective outreach than typical single-interaction solutions."
+        },
+        {
+          "factor": "Full-cycle sales automation (lead qualification, outreach, scheduling)",
+          "strength": "medium",
+          "description": "End-to-end functionality is increasingly standard but combining it with deep contextual memory is rare."
+        }
+      ],
+      "unique_selling_propositions": [
+        "Personalized customer engagement through dynamic contextual memory",
+        "Autonomous performance across the entire sales funnel with multi-agent coordination",
+        "Increased conversion through adaptive, data-driven outreach and follow-up"
+      ],
+      "market_positioning": {
+        "target_segment": "B2B sales teams in mid-market and enterprise organizations seeking scalable outreach and improved conversion rates",
+        "positioning_strategy": "Positioned as an intelligent co-pilot and automation engine enhancing traditional SDR teams, with a focus on learning and personalization over time to maximize revenue impact",
+        "market_fit_score": 8.5
+      },
+      "key_insights": [
+        "The contextual memory feature is a clear differentiator versus rule-based and static outbound AI tools.",
+        "Successful market entry will rely on clearly communicating the compounding ROI of learning customer preferences."
+      ],
+      "recommendations": [
+        "Highlight quantifiable improvements in sales KPIs (engagement, win rate) driven by contextual memory in case studies and demos to build market trust.",
+        "Pursue integrations with major CRM systems for frictionless workflow adoption.",
+        "Leverage partnerships with SDR agencies or sales consultancies to accelerate customer acquisition and feedback loops."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Market Positioning Analyst",
+      "timestamp": "2024-06-13T20:29:41Z"
+    }
+  },
+  "test_passed": true
+}

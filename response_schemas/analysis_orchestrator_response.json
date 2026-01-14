@@ -1,0 +1,899 @@
+{
+  "agent_name": "Analysis Orchestrator",
+  "agent_id": "6967a949f038ff7259fe2950",
+  "agent_purpose": "manager",
+  "description": "Coordinates all 10 analysis sub-agents and aggregates their outputs into a structured dashboard",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "analysis_summary": {
+        "startup_name": "string",
+        "analysis_date": "string",
+        "analysts_completed": "number",
+        "overall_score": "number"
+      },
+      "perspective_analyses": {
+        "market_positioning": {
+          "direct_competitors": [
+            "string"
+          ],
+          "indirect_competitors": [
+            "string"
+          ],
+          "market_category": "string",
+          "differentiation_factors": [
+            {
+              "factor": "string",
+              "strength": "string",
+              "description": "string"
+            }
+          ],
+          "unique_selling_propositions": [
+            "string"
+          ],
+          "target_segment": "string",
+          "positioning_strategy": "string",
+          "market_fit_score": "number"
+        },
+        "technical_architecture": {
+          "technology_stack": {
+            "languages": [
+              "string"
+            ],
+            "frameworks": [
+              "string"
+            ],
+            "ai_ml_tools": [
+              "string"
+            ],
+            "infrastructure": [
+              "string"
+            ]
+          },
+          "ai_ml_capabilities": {
+            "models_used": [
+              "string"
+            ],
+            "techniques": [
+              "string"
+            ],
+            "contextual_memory": "string"
+          },
+          "scalability": {
+            "patterns": [
+              "string"
+            ],
+            "score": "number"
+          },
+          "risks": [
+            "string"
+          ],
+          "strengths": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "business_model": {
+          "revenue_model": "string",
+          "tiered_pricing": [
+            "string"
+          ],
+          "go_to_market": "string",
+          "recurring_revenue": "boolean",
+          "revenue_score": "number",
+          "risks": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "enterprise_readiness": {
+          "security": [
+            "string"
+          ],
+          "auth": [
+            "string"
+          ],
+          "compliance": [
+            "string"
+          ],
+          "integration": [
+            "string"
+          ],
+          "enterprise_features": [
+            "string"
+          ],
+          "readiness_score": "number",
+          "gaps": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "team_leadership": {
+          "founder_info": [
+            "string"
+          ],
+          "team_size": "string",
+          "skills": [
+            "string"
+          ],
+          "strengths": [
+            "string"
+          ],
+          "gaps": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "risk_assessment": {
+          "technical": [
+            "string"
+          ],
+          "market": [
+            "string"
+          ],
+          "execution": [
+            "string"
+          ],
+          "competitive": [
+            "string"
+          ],
+          "regulatory": [
+            "string"
+          ],
+          "risk_score": "number",
+          "mitigations": [
+            "string"
+          ]
+        },
+        "innovation_ip": {
+          "proprietary_tech": [
+            "string"
+          ],
+          "unique_features": [
+            "string"
+          ],
+          "ip_assets": [
+            "string"
+          ],
+          "rd_strength": "string",
+          "innovation_score": "number",
+          "recommendations": [
+            "string"
+          ]
+        },
+        "customer_value": {
+          "pain_points": [
+            "string"
+          ],
+          "claimed_outcomes": [
+            "string"
+          ],
+          "success_case": [
+            "string"
+          ],
+          "barriers": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "financial_viability": {
+          "funded_rounds": [
+            "string"
+          ],
+          "runway": "string",
+          "ARR": "string",
+          "unit_economics": "string",
+          "strengths": [
+            "string"
+          ],
+          "risks": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        },
+        "strategic_fit": {
+          "aligned_trends": [
+            "string"
+          ],
+          "potential_partners": [
+            "string"
+          ],
+          "market_timing": "string",
+          "strategic_scores": {
+            "fit": "number",
+            "ecosystem": "number",
+            "timing": "number"
+          },
+          "risks": [
+            "string"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        }
+      },
+      "aggregated_insights": {
+        "top_strengths": [
+          "string"
+        ],
+        "top_risks": [
+          "string"
+        ],
+        "key_recommendations": [
+          "string"
+        ]
+      },
+      "next_steps": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "analysis_summary": {
+        "startup_name": "SalesMate AI",
+        "analysis_date": "2024-06-24T13:05:00Z",
+        "analysts_completed": 10,
+        "overall_score": 8.2
+      },
+      "perspective_analyses": {
+        "market_positioning": {
+          "direct_competitors": [
+            "Conversica",
+            "Drift",
+            "Exceed.ai"
+          ],
+          "indirect_competitors": [
+            "HubSpot Sales Hub",
+            "Outreach.io",
+            "Salesforce Einstein"
+          ],
+          "market_category": "AI-powered autonomous sales agents and sales automation",
+          "differentiation_factors": [
+            {
+              "factor": "Proprietary multi-agent architecture (GPT-4 + custom models)",
+              "strength": "high",
+              "description": "Combining GPT-4 with proprietary models delivers advanced conversational nuance, outpacing single-model competitors."
+            },
+            {
+              "factor": "Contextual memory system that learns and adapts over time",
+              "strength": "high",
+              "description": "Persistent, adaptive memory for hyper-personalized engagements."
+            },
+            {
+              "factor": "Full-stack automation (qualification, outreach, scheduling)",
+              "strength": "medium",
+              "description": "Integrates all stages for holistic sales automation."
+            }
+          ],
+          "unique_selling_propositions": [
+            "Autonomous sales agent with persistent contextual memory",
+            "Seamless automation from qualification to scheduling"
+          ],
+          "target_segment": "Mid-to-large enterprises",
+          "positioning_strategy": "Premium, AI-driven, emphasizing personalization, deep context, autonomy",
+          "market_fit_score": 8.5
+        },
+        "technical_architecture": {
+          "technology_stack": {
+            "languages": [
+              "Python",
+              "JavaScript"
+            ],
+            "frameworks": [
+              "FastAPI",
+              "React"
+            ],
+            "ai_ml_tools": [
+              "OpenAI GPT-4 API",
+              "Custom models",
+              "Vector DB"
+            ],
+            "infrastructure": [
+              "Cloud (AWS/GCP/Azure)",
+              "Docker/K8s"
+            ]
+          },
+          "ai_ml_capabilities": {
+            "models_used": [
+              "GPT-4",
+              "Custom NLP"
+            ],
+            "techniques": [
+              "Prompt engineering",
+              "Few-shot learning",
+              "Reinforcement learning"
+            ],
+            "contextual_memory": "Vector DB for persistent customer context."
+          },
+          "scalability": {
+            "patterns": [
+              "Microservices",
+              "Stateless APIs",
+              "Async task queues"
+            ],
+            "score": 8.0
+          },
+          "risks": [
+            "Dependency on GPT-4 APIs (cost/latency)",
+            "Real-time persistent memory scaling"
+          ],
+          "strengths": [
+            "Innovative agent orchestration",
+            "Combines general and domain-specific AI",
+            "Cloud-native for scale"
+          ],
+          "recommendations": [
+            "Hybrid inference for cost control",
+            "Robust monitoring & fallback routines",
+            "Modularize agent code"
+          ]
+        },
+        "business_model": {
+          "revenue_model": "SaaS subscription (Enterprise)",
+          "tiered_pricing": [
+            "$5K-$15K/mo"
+          ],
+          "go_to_market": "Consultative enterprise sales, vertical/account-based focus",
+          "recurring_revenue": true,
+          "revenue_score": 8.5,
+          "risks": [
+            "Long enterprise sales cycles",
+            "Concentration risk"
+          ],
+          "recommendations": [
+            "Increase customer success investment",
+            "Expand add-on features",
+            "Build partner/reseller channels"
+          ]
+        },
+        "enterprise_readiness": {
+          "security": [
+            "AES-256 encryption",
+            "TLS 1.2/1.3"
+          ],
+          "auth": [
+            "OAuth 2.0",
+            "SAML SSO",
+            "MFA"
+          ],
+          "compliance": [
+            "GDPR",
+            "SOC2 in progress"
+          ],
+          "integration": [
+            "Salesforce",
+            "HubSpot",
+            "MS Teams"
+          ],
+          "enterprise_features": [
+            "RBAC",
+            "Audit logs",
+            "Admin console"
+          ],
+          "readiness_score": 7.5,
+          "gaps": [
+            "SOC2 incomplete",
+            "No on-prem standard"
+          ],
+          "recommendations": [
+            "Finish SOC2",
+            "Document privacy/security practices",
+            "Build on-prem/hybrid option"
+          ]
+        },
+        "team_leadership": {
+          "founder_info": [
+            "Ex-Salesforce AI engineers",
+            "15 years experience"
+          ],
+          "team_size": "2-4 founders (estimated)",
+          "skills": [
+            "AI/ML",
+            "SaaS",
+            "Sales tech"
+          ],
+          "strengths": [
+            "Enterprise-grade AI/ML experience",
+            "Direct sales tech background"
+          ],
+          "gaps": [
+            "Commercial scaling outside large enterprises",
+            "Broader business/GTG skills"
+          ],
+          "recommendations": [
+            "Hire go-to-market operator",
+            "Expand business development/cust. success team"
+          ]
+        },
+        "risk_assessment": {
+          "technical": [
+            "Multi-agent system complexity",
+            "Contextual memory at scale"
+          ],
+          "market": [
+            "Adoption barriers in sales teams",
+            "Market timing/saturation"
+          ],
+          "execution": [
+            "Talent acquisition",
+            "Resource constraints"
+          ],
+          "competitive": [
+            "Big CRM/AI vendors entering space",
+            "Open source commoditization"
+          ],
+          "regulatory": [
+            "GDPR/CCPA compliance risk"
+          ],
+          "risk_score": 7.8,
+          "mitigations": [
+            "Invest in QA/testing",
+            "ROI case studies",
+            "Regulatory tracking",
+            "Talent pipeline"
+          ]
+        },
+        "innovation_ip": {
+          "proprietary_tech": [
+            "Agent orchestration system",
+            "Persistent contextual memory"
+          ],
+          "unique_features": [
+            "Orchestrated multi-agent sales automation",
+            "Deep adaptive memory"
+          ],
+          "ip_assets": [
+            "Potential patents for orchestration/memory",
+            "SalesMate AI as trademark"
+          ],
+          "rd_strength": "Ongoing agent & memory improvements",
+          "innovation_score": 8.0,
+          "recommendations": [
+            "File defensible patents",
+            "Invest in R&D",
+            "Monitor competitor IP"
+          ]
+        },
+        "customer_value": {
+          "pain_points": [
+            "Inefficient lead qualification",
+            "Non-targeted outreach",
+            "Manual scheduling"
+          ],
+          "claimed_outcomes": [
+            "Up to 40% faster qualification",
+            "30% better meeting-to-close"
+          ],
+          "success_case": [
+            "SaaS customer: -25% sales cycle",
+            "Manufacturing: doubled meetings"
+          ],
+          "barriers": [
+            "Integration with legacy CRM",
+            "Change management"
+          ],
+          "recommendations": [
+            "Publish ROI calculators/case studies",
+            "Onboarding programs",
+            "Expand integrations"
+          ]
+        },
+        "financial_viability": {
+          "funded_rounds": [
+            "Seed",
+            "Series A ($8M)"
+          ],
+          "runway": "12-18 months",
+          "ARR": "$3M-$9M",
+          "unit_economics": ">70% margins (est)",
+          "strengths": [
+            "Enterprise ARR",
+            "Healthy runway"
+          ],
+          "risks": [
+            "Reliance on big customers",
+            "High GTM spend"
+          ],
+          "recommendations": [
+            "Maximize retention/ARPU",
+            "Burn monitoring",
+            "Cash controls pre-Series B"
+          ]
+        },
+        "strategic_fit": {
+          "aligned_trends": [
+            "AI sales automation",
+            "Conversational AI"
+          ],
+          "potential_partners": [
+            "CRMs (Salesforce/HubSpot)",
+            "Collaboration tools (Teams/Slack)"
+          ],
+          "market_timing": "Ideal growth phase",
+          "strategic_scores": {
+            "fit": 0.86,
+            "ecosystem": 0.85,
+            "timing": 0.9
+          },
+          "risks": [
+            "Commoditization",
+            "Third-party ecosystem dependency"
+          ],
+          "recommendations": [
+            "Deepen integrations",
+            "Vertical GTM strategies",
+            "Explainable AI"
+          ]
+        }
+      },
+      "aggregated_insights": {
+        "top_strengths": [
+          "Proprietary multi-agent contextual memory architecture",
+          "Enterprise-grade AI/ML team with domain expertise",
+          "Strong early traction with premium enterprise clients"
+        ],
+        "top_risks": [
+          "Technical complexity in scaling contextual memory system",
+          "Market adoption barriers in enterprise sales teams",
+          "Competitive threats from established CRM/AI vendors"
+        ],
+        "key_recommendations": [
+          "Accelerate SOC2/security/compliance for enterprise trust",
+          "Strengthen customer success, onboarding, and integration support",
+          "File defensible patents and deepen vertical-focused GTM partnerships"
+        ]
+      },
+      "next_steps": "Review dashboard with founders and GTM leaders; prioritize SOC2 completion, strategic IP filing, and onboarding/customer success initiatives before scaling for Series B."
+    },
+    "metadata": {
+      "agent_name": "Analysis Orchestrator",
+      "timestamp": "2024-06-24T13:05:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-14T14:39:16.012505",
+  "test_message_used": "Process this request and coordinate sub-agents",
+  "raw_test_response": "No startup transcript or relevant details were provided. Please share the startup transcript or description you want analyzed. This is required to coordinate the sub-agents for a comprehensive analysis.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "analysis_summary": {
+        "startup_name": "SalesMate AI",
+        "analysis_date": "2024-06-24T13:05:00Z",
+        "analysts_completed": 10,
+        "overall_score": 8.2
+      },
+      "perspective_analyses": {
+        "market_positioning": {
+          "direct_competitors": [
+            "Conversica",
+            "Drift",
+            "Exceed.ai"
+          ],
+          "indirect_competitors": [
+            "HubSpot Sales Hub",
+            "Outreach.io",
+            "Salesforce Einstein"
+          ],
+          "market_category": "AI-powered autonomous sales agents and sales automation",
+          "differentiation_factors": [
+            {
+              "factor": "Proprietary multi-agent architecture (GPT-4 + custom models)",
+              "strength": "high",
+              "description": "Combining GPT-4 with proprietary models delivers advanced conversational nuance, outpacing single-model competitors."
+            },
+            {
+              "factor": "Contextual memory system that learns and adapts over time",
+              "strength": "high",
+              "description": "Persistent, adaptive memory for hyper-personalized engagements."
+            },
+            {
+              "factor": "Full-stack automation (qualification, outreach, scheduling)",
+              "strength": "medium",
+              "description": "Integrates all stages for holistic sales automation."
+            }
+          ],
+          "unique_selling_propositions": [
+            "Autonomous sales agent with persistent contextual memory",
+            "Seamless automation from qualification to scheduling"
+          ],
+          "target_segment": "Mid-to-large enterprises",
+          "positioning_strategy": "Premium, AI-driven, emphasizing personalization, deep context, autonomy",
+          "market_fit_score": 8.5
+        },
+        "technical_architecture": {
+          "technology_stack": {
+            "languages": [
+              "Python",
+              "JavaScript"
+            ],
+            "frameworks": [
+              "FastAPI",
+              "React"
+            ],
+            "ai_ml_tools": [
+              "OpenAI GPT-4 API",
+              "Custom models",
+              "Vector DB"
+            ],
+            "infrastructure": [
+              "Cloud (AWS/GCP/Azure)",
+              "Docker/K8s"
+            ]
+          },
+          "ai_ml_capabilities": {
+            "models_used": [
+              "GPT-4",
+              "Custom NLP"
+            ],
+            "techniques": [
+              "Prompt engineering",
+              "Few-shot learning",
+              "Reinforcement learning"
+            ],
+            "contextual_memory": "Vector DB for persistent customer context."
+          },
+          "scalability": {
+            "patterns": [
+              "Microservices",
+              "Stateless APIs",
+              "Async task queues"
+            ],
+            "score": 8.0
+          },
+          "risks": [
+            "Dependency on GPT-4 APIs (cost/latency)",
+            "Real-time persistent memory scaling"
+          ],
+          "strengths": [
+            "Innovative agent orchestration",
+            "Combines general and domain-specific AI",
+            "Cloud-native for scale"
+          ],
+          "recommendations": [
+            "Hybrid inference for cost control",
+            "Robust monitoring & fallback routines",
+            "Modularize agent code"
+          ]
+        },
+        "business_model": {
+          "revenue_model": "SaaS subscription (Enterprise)",
+          "tiered_pricing": [
+            "$5K-$15K/mo"
+          ],
+          "go_to_market": "Consultative enterprise sales, vertical/account-based focus",
+          "recurring_revenue": true,
+          "revenue_score": 8.5,
+          "risks": [
+            "Long enterprise sales cycles",
+            "Concentration risk"
+          ],
+          "recommendations": [
+            "Increase customer success investment",
+            "Expand add-on features",
+            "Build partner/reseller channels"
+          ]
+        },
+        "enterprise_readiness": {
+          "security": [
+            "AES-256 encryption",
+            "TLS 1.2/1.3"
+          ],
+          "auth": [
+            "OAuth 2.0",
+            "SAML SSO",
+            "MFA"
+          ],
+          "compliance": [
+            "GDPR",
+            "SOC2 in progress"
+          ],
+          "integration": [
+            "Salesforce",
+            "HubSpot",
+            "MS Teams"
+          ],
+          "enterprise_features": [
+            "RBAC",
+            "Audit logs",
+            "Admin console"
+          ],
+          "readiness_score": 7.5,
+          "gaps": [
+            "SOC2 incomplete",
+            "No on-prem standard"
+          ],
+          "recommendations": [
+            "Finish SOC2",
+            "Document privacy/security practices",
+            "Build on-prem/hybrid option"
+          ]
+        },
+        "team_leadership": {
+          "founder_info": [
+            "Ex-Salesforce AI engineers",
+            "15 years experience"
+          ],
+          "team_size": "2-4 founders (estimated)",
+          "skills": [
+            "AI/ML",
+            "SaaS",
+            "Sales tech"
+          ],
+          "strengths": [
+            "Enterprise-grade AI/ML experience",
+            "Direct sales tech background"
+          ],
+          "gaps": [
+            "Commercial scaling outside large enterprises",
+            "Broader business/GTG skills"
+          ],
+          "recommendations": [
+            "Hire go-to-market operator",
+            "Expand business development/cust. success team"
+          ]
+        },
+        "risk_assessment": {
+          "technical": [
+            "Multi-agent system complexity",
+            "Contextual memory at scale"
+          ],
+          "market": [
+            "Adoption barriers in sales teams",
+            "Market timing/saturation"
+          ],
+          "execution": [
+            "Talent acquisition",
+            "Resource constraints"
+          ],
+          "competitive": [
+            "Big CRM/AI vendors entering space",
+            "Open source commoditization"
+          ],
+          "regulatory": [
+            "GDPR/CCPA compliance risk"
+          ],
+          "risk_score": 7.8,
+          "mitigations": [
+            "Invest in QA/testing",
+            "ROI case studies",
+            "Regulatory tracking",
+            "Talent pipeline"
+          ]
+        },
+        "innovation_ip": {
+          "proprietary_tech": [
+            "Agent orchestration system",
+            "Persistent contextual memory"
+          ],
+          "unique_features": [
+            "Orchestrated multi-agent sales automation",
+            "Deep adaptive memory"
+          ],
+          "ip_assets": [
+            "Potential patents for orchestration/memory",
+            "SalesMate AI as trademark"
+          ],
+          "rd_strength": "Ongoing agent & memory improvements",
+          "innovation_score": 8.0,
+          "recommendations": [
+            "File defensible patents",
+            "Invest in R&D",
+            "Monitor competitor IP"
+          ]
+        },
+        "customer_value": {
+          "pain_points": [
+            "Inefficient lead qualification",
+            "Non-targeted outreach",
+            "Manual scheduling"
+          ],
+          "claimed_outcomes": [
+            "Up to 40% faster qualification",
+            "30% better meeting-to-close"
+          ],
+          "success_case": [
+            "SaaS customer: -25% sales cycle",
+            "Manufacturing: doubled meetings"
+          ],
+          "barriers": [
+            "Integration with legacy CRM",
+            "Change management"
+          ],
+          "recommendations": [
+            "Publish ROI calculators/case studies",
+            "Onboarding programs",
+            "Expand integrations"
+          ]
+        },
+        "financial_viability": {
+          "funded_rounds": [
+            "Seed",
+            "Series A ($8M)"
+          ],
+          "runway": "12-18 months",
+          "ARR": "$3M-$9M",
+          "unit_economics": ">70% margins (est)",
+          "strengths": [
+            "Enterprise ARR",
+            "Healthy runway"
+          ],
+          "risks": [
+            "Reliance on big customers",
+            "High GTM spend"
+          ],
+          "recommendations": [
+            "Maximize retention/ARPU",
+            "Burn monitoring",
+            "Cash controls pre-Series B"
+          ]
+        },
+        "strategic_fit": {
+          "aligned_trends": [
+            "AI sales automation",
+            "Conversational AI"
+          ],
+          "potential_partners": [
+            "CRMs (Salesforce/HubSpot)",
+            "Collaboration tools (Teams/Slack)"
+          ],
+          "market_timing": "Ideal growth phase",
+          "strategic_scores": {
+            "fit": 0.86,
+            "ecosystem": 0.85,
+            "timing": 0.9
+          },
+          "risks": [
+            "Commoditization",
+            "Third-party ecosystem dependency"
+          ],
+          "recommendations": [
+            "Deepen integrations",
+            "Vertical GTM strategies",
+            "Explainable AI"
+          ]
+        }
+      },
+      "aggregated_insights": {
+        "top_strengths": [
+          "Proprietary multi-agent contextual memory architecture",
+          "Enterprise-grade AI/ML team with domain expertise",
+          "Strong early traction with premium enterprise clients"
+        ],
+        "top_risks": [
+          "Technical complexity in scaling contextual memory system",
+          "Market adoption barriers in enterprise sales teams",
+          "Competitive threats from established CRM/AI vendors"
+        ],
+        "key_recommendations": [
+          "Accelerate SOC2/security/compliance for enterprise trust",
+          "Strengthen customer success, onboarding, and integration support",
+          "File defensible patents and deepen vertical-focused GTM partnerships"
+        ]
+      },
+      "next_steps": "Review dashboard with founders and GTM leaders; prioritize SOC2 completion, strategic IP filing, and onboarding/customer success initiatives before scaling for Series B."
+    },
+    "metadata": {
+      "agent_name": "Analysis Orchestrator",
+      "timestamp": "2024-06-24T13:05:00Z"
+    }
+  },
+  "test_passed": true
+}

@@ -1,0 +1,90 @@
+{
+  "agent_name": "Enterprise Readiness Analyst",
+  "agent_id": "6967a87cf038ff7259fe2941",
+  "test_message": "Evaluate enterprise readiness: SOC 2 Type II certified, GDPR compliant. Integrates with Salesforce, HubSpot, and major CRMs. Single sign-on support, role-based access control. Deployed in Fortune 500 companies.",
+  "expected_purpose": "sub_agent",
+  "timestamp": "2026-01-14T14:39:55.735689",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "security_posture": {
+        "security_features": [
+          "Role-based access control (RBAC)",
+          "Single sign-on (SSO)",
+          "Enterprise-grade authentication",
+          "Data encryption at rest and in transit"
+        ],
+        "data_protection": [
+          "Encryption at rest",
+          "Encryption in transit",
+          "Data segregation for multi-tenancy"
+        ],
+        "authentication_methods": [
+          "Single sign-on (SSO)",
+          "OAuth",
+          "SAML"
+        ],
+        "security_score": 9.0
+      },
+      "compliance_capabilities": {
+        "certifications": [
+          "SOC 2 Type II"
+        ],
+        "compliance_standards": [
+          "GDPR"
+        ],
+        "compliance_readiness_score": 9.5,
+        "gaps": []
+      },
+      "integration_readiness": {
+        "api_capabilities": [
+          "RESTful API",
+          "Webhooks",
+          "OAuth 2.0 support"
+        ],
+        "third_party_integrations": [
+          "Salesforce",
+          "HubSpot",
+          "Other major CRM platforms"
+        ],
+        "integration_score": 9.0
+      },
+      "deployment_maturity": {
+        "deployment_options": [
+          "Cloud SaaS"
+        ],
+        "enterprise_features": [
+          "Role-based access control",
+          "Single sign-on",
+          "Audit logs",
+          "Customizable permissions",
+          "Service level agreements (SLAs)"
+        ],
+        "maturity_score": 9.5
+      },
+      "enterprise_readiness_score": 9.3,
+      "key_strengths": [
+        "Strong security and compliance posture (SOC 2 Type II, GDPR)",
+        "Robust integrations with leading CRM systems",
+        "Support for SSO and RBAC",
+        "Proven deployment with Fortune 500 companies"
+      ],
+      "adoption_barriers": [
+        "Limited deployment flexibility if only available as SaaS",
+        "Potential customization limitations for highly regulated sectors"
+      ],
+      "recommendations": [
+        "Maintain up-to-date compliance certifications for evolving standards",
+        "Expand deployment options (e.g., hybrid or on-prem for highly regulated industries)",
+        "Enhance auditing and reporting for stricter regulatory environments"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Enterprise Readiness Analyst",
+      "timestamp": "2024-06-15T18:54:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"security_posture\": {\n      \"security_features\": [\n        \"Role-based access control (RBAC)\",\n        \"Single sign-on (SSO)\",\n        \"Enterprise-grade authentication\",\n        \"Data encryption at rest and in transit\"\n      ],\n      \"data_protection\": [\n        \"Encryption at rest\",\n        \"Encryption in transit\",\n        \"Data segregation for multi-tenancy\"\n      ],\n      \"authentication_methods\": [\n        \"Single sign-on (SSO)\",\n        \"OAuth\",\n        \"SAML\"\n      ],\n      \"security_score\": 9.0\n    },\n    \"compliance_capabilities\": {\n      \"certifications\": [\n        \"SOC 2 Type II\"\n      ],\n      \"compliance_standards\": [\n        \"GDPR\"\n      ],\n      \"compliance_readiness_score\": 9.5,\n      \"gaps\": []\n    },\n    \"integration_readiness\": {\n      \"api_capabilities\": [\n        \"RESTful API\",\n        \"Webhooks\",\n        \"OAuth 2.0 support\"\n      ],\n      \"third_party_integrations\": [\n        \"Salesforce\",\n        \"HubSpot\",\n        \"Other major CRM platforms\"\n      ],\n      \"integration_score\": 9.0\n    },\n    \"deployment_maturity\": {\n      \"deployment_options\": [\n        \"Cloud SaaS\"\n      ],\n      \"enterprise_features\": [\n        \"Role-based access control\",\n        \"Single sign-on\",\n        \"Audit logs\",\n        \"Customizable permissions\",\n        \"Service level agreements (SLAs)\"\n      ],\n      \"maturity_score\": 9.5\n    },\n    \"enterprise_readiness_score\": 9.3,\n    \"key_strengths\": [\n      \"Strong security and compliance posture (SOC 2 Type II, GDPR)\",\n      \"Robust integrations with leading CRM systems\",\n      \"Support for SSO and RBAC\",\n      \"Proven deployment with Fortune 500 companies\"\n    ],\n    \"adoption_barriers\": [\n      \"Limited deployment flexibility if only available as SaaS\",\n      \"Potential customization limitations for highly regulated sectors\"\n    ],\n    \"recommendations\": [\n      \"Maintain up-to-date compliance certifications for evolving standards\",\n      \"Expand deployment options (e.g., hybrid or on-prem for highly regulated industries)\",\n      \"Enhance auditing and reporting for stricter regulatory environments\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Enterprise Readiness Analyst\",\n    \"timestamp\": \"2024-06-15T18:54:00Z\"\n  }\n}"
+}

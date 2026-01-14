@@ -1,0 +1,211 @@
+{
+  "agent_name": "Strategic Fit Analyst",
+  "agent_id": "6967a922f038ff7259fe294c",
+  "agent_purpose": "analyzer",
+  "description": "Evaluates trend alignment, partnership potential, market timing, and ecosystem positioning",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "trend_alignment": {
+        "aligned_trends": [
+          "string"
+        ],
+        "trend_strength": "string",
+        "alignment_score": "number"
+      },
+      "partnership_potential": {
+        "potential_partners": [
+          "string"
+        ],
+        "integration_opportunities": [
+          "string"
+        ],
+        "ecosystem_fit_score": "number"
+      },
+      "market_timing": {
+        "timing_assessment": "string",
+        "market_readiness": "string",
+        "timing_score": "number"
+      },
+      "strategic_positioning": {
+        "position_in_ecosystem": "string",
+        "strategic_advantages": [
+          "string"
+        ],
+        "positioning_score": "number"
+      },
+      "future_readiness": {
+        "emerging_trends": [
+          "string"
+        ],
+        "adaptability_score": "number"
+      },
+      "strategic_fit_score": "number",
+      "strategic_opportunities": [
+        "string"
+      ],
+      "strategic_risks": [
+        "string"
+      ],
+      "recommendations": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "trend_alignment": {
+        "aligned_trends": [
+          "Enterprise AI adoption",
+          "Sales automation",
+          "CRM system integration",
+          "Workflow automation"
+        ],
+        "trend_strength": "high",
+        "alignment_score": 0.92
+      },
+      "partnership_potential": {
+        "potential_partners": [
+          "Salesforce",
+          "Microsoft",
+          "HubSpot",
+          "Oracle",
+          "SAP"
+        ],
+        "integration_opportunities": [
+          "CRM platform integration",
+          "Joint go-to-market initiatives",
+          "AI-driven sales enablement modules"
+        ],
+        "ecosystem_fit_score": 0.88
+      },
+      "market_timing": {
+        "timing_assessment": "Strong alignment with current surge in enterprise spend on AI and automation tools; the sales automation market growth trajectory and demand for intelligent solutions support favorable timing.",
+        "market_readiness": "high",
+        "timing_score": 0.9
+      },
+      "strategic_positioning": {
+        "position_in_ecosystem": "Well-positioned as an AI-driven sales automation solution with established ecosystem touchpoints into CRM platforms and enterprise sales workflows.",
+        "strategic_advantages": [
+          "Synergy with leading CRM providers",
+          "AI-native automation capabilities",
+          "Established use case in high-growth market"
+        ],
+        "positioning_score": 0.85
+      },
+      "future_readiness": {
+        "emerging_trends": [
+          "Generative AI for sales",
+          "Conversational automation",
+          "Predictive analytics in CRM",
+          "Hyper-personalization"
+        ],
+        "adaptability_score": 0.83
+      },
+      "strategic_fit_score": 0.88,
+      "strategic_opportunities": [
+        "Potential acquisition by major CRM or cloud providers",
+        "Deeper integration partnerships with enterprise SaaS vendors",
+        "Expansion into adjacent verticals using AI-driven automation"
+      ],
+      "strategic_risks": [
+        "Competitive response from established CRM players",
+        "Market saturation by new AI entrants",
+        "Integration complexity with legacy systems"
+      ],
+      "recommendations": [
+        "Pursue strategic partnerships with top CRM vendors to accelerate adoption",
+        "Strengthen AI differentiation through unique sales automation features",
+        "Evaluate M&A dialogues with key ecosystem players like Salesforce and Microsoft",
+        "Invest in interoperability and seamless integration to mitigate vendor lock-in risk"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Strategic Fit Analyst",
+      "timestamp": "2024-06-12T17:04:18Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-14T14:40:51.686675",
+  "test_message_used": "Analyze this sample data for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "trend_alignment": {
+        "aligned_trends": [
+          "Enterprise AI adoption",
+          "Sales automation",
+          "CRM system integration",
+          "Workflow automation"
+        ],
+        "trend_strength": "high",
+        "alignment_score": 0.92
+      },
+      "partnership_potential": {
+        "potential_partners": [
+          "Salesforce",
+          "Microsoft",
+          "HubSpot",
+          "Oracle",
+          "SAP"
+        ],
+        "integration_opportunities": [
+          "CRM platform integration",
+          "Joint go-to-market initiatives",
+          "AI-driven sales enablement modules"
+        ],
+        "ecosystem_fit_score": 0.88
+      },
+      "market_timing": {
+        "timing_assessment": "Strong alignment with current surge in enterprise spend on AI and automation tools; the sales automation market growth trajectory and demand for intelligent solutions support favorable timing.",
+        "market_readiness": "high",
+        "timing_score": 0.9
+      },
+      "strategic_positioning": {
+        "position_in_ecosystem": "Well-positioned as an AI-driven sales automation solution with established ecosystem touchpoints into CRM platforms and enterprise sales workflows.",
+        "strategic_advantages": [
+          "Synergy with leading CRM providers",
+          "AI-native automation capabilities",
+          "Established use case in high-growth market"
+        ],
+        "positioning_score": 0.85
+      },
+      "future_readiness": {
+        "emerging_trends": [
+          "Generative AI for sales",
+          "Conversational automation",
+          "Predictive analytics in CRM",
+          "Hyper-personalization"
+        ],
+        "adaptability_score": 0.83
+      },
+      "strategic_fit_score": 0.88,
+      "strategic_opportunities": [
+        "Potential acquisition by major CRM or cloud providers",
+        "Deeper integration partnerships with enterprise SaaS vendors",
+        "Expansion into adjacent verticals using AI-driven automation"
+      ],
+      "strategic_risks": [
+        "Competitive response from established CRM players",
+        "Market saturation by new AI entrants",
+        "Integration complexity with legacy systems"
+      ],
+      "recommendations": [
+        "Pursue strategic partnerships with top CRM vendors to accelerate adoption",
+        "Strengthen AI differentiation through unique sales automation features",
+        "Evaluate M&A dialogues with key ecosystem players like Salesforce and Microsoft",
+        "Invest in interoperability and seamless integration to mitigate vendor lock-in risk"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Strategic Fit Analyst",
+      "timestamp": "2024-06-12T17:04:18Z"
+    }
+  },
+  "test_passed": true
+}

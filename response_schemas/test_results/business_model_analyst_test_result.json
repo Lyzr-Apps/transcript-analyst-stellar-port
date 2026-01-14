@@ -1,0 +1,78 @@
+{
+  "agent_name": "Business Model Analyst",
+  "agent_id": "6967a85c55d255804bb16ca4",
+  "test_message": "Assess business model: We have 50 enterprise customers paying $5K-$15K monthly. Pricing tiers based on agent usage and integrations. Go-to-market through direct enterprise sales and partner channel.",
+  "expected_purpose": "sub_agent",
+  "timestamp": "2026-01-14T14:39:45.398545",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "revenue_model": {
+        "primary_revenue_streams": [
+          "Enterprise SaaS subscriptions based on agent usage and integrations"
+        ],
+        "secondary_revenue_streams": [
+          "Professional services (integration setup, customizations)",
+          "Partner channel commissions"
+        ],
+        "model_type": "Usage-based SaaS subscription",
+        "recurring_revenue": true
+      },
+      "pricing_strategy": {
+        "pricing_model": "Tiered subscription pricing based on agent usage and level of integrations",
+        "price_points": [
+          "$5K/month",
+          "$10K/month",
+          "$15K/month"
+        ],
+        "competitive_positioning": "Premium enterprise-focused, usage-based with flexibility for large deployments",
+        "pricing_score": 8.5
+      },
+      "go_to_market": {
+        "target_customers": [
+          "Large enterprises",
+          "Fortune 1000 companies",
+          "Industries with complex process automation needs"
+        ],
+        "acquisition_channels": [
+          "Direct enterprise sales",
+          "Partner channel (consulting firms, systems integrators)"
+        ],
+        "sales_approach": "High-touch consultative sales with dedicated account teams",
+        "market_entry_strategy": "Leverage strategic partnerships and direct sales into key verticals"
+      },
+      "monetization_potential": {
+        "revenue_potential_score": 8.0,
+        "growth_opportunities": [
+          "Upsell higher tiers and additional integrations",
+          "Expand to new enterprise verticals",
+          "Offer platform extensions or APIs",
+          "International expansion via channel partners"
+        ],
+        "monetization_risks": [
+          "Sales cycle length due to enterprise complexity",
+          "Customer concentration risk",
+          "Competitive pricing pressure from other AI automation vendors"
+        ]
+      },
+      "key_insights": [
+        "Strong recurring revenue foundation with enterprise clients on multi-thousand dollar monthly commitments.",
+        "Usage-based, tiered pricing aligns well with enterprise scalability needs and monetizes customer growth.",
+        "Partner channel expands reach but requires investment in enablement and co-marketing."
+      ],
+      "recommendations": [
+        "Develop mid-market offerings to diversify customer base.",
+        "Enhance integration ecosystem to drive upsell and stickiness.",
+        "Invest in partner success programs to accelerate indirect sales.",
+        "Monitor competitive landscape to maintain pricing power and value differentiation."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Business Model Analyst",
+      "timestamp": "2024-06-12T17:55:31Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"revenue_model\": {\n      \"primary_revenue_streams\": [\"Enterprise SaaS subscriptions based on agent usage and integrations\"],\n      \"secondary_revenue_streams\": [\"Professional services (integration setup, customizations)\", \"Partner channel commissions\"],\n      \"model_type\": \"Usage-based SaaS subscription\",\n      \"recurring_revenue\": true\n    },\n    \"pricing_strategy\": {\n      \"pricing_model\": \"Tiered subscription pricing based on agent usage and level of integrations\",\n      \"price_points\": [\"$5K/month\", \"$10K/month\", \"$15K/month\"],\n      \"competitive_positioning\": \"Premium enterprise-focused, usage-based with flexibility for large deployments\",\n      \"pricing_score\": 8.5\n    },\n    \"go_to_market\": {\n      \"target_customers\": [\"Large enterprises\", \"Fortune 1000 companies\", \"Industries with complex process automation needs\"],\n      \"acquisition_channels\": [\"Direct enterprise sales\", \"Partner channel (consulting firms, systems integrators)\"],\n      \"sales_approach\": \"High-touch consultative sales with dedicated account teams\",\n      \"market_entry_strategy\": \"Leverage strategic partnerships and direct sales into key verticals\"\n    },\n    \"monetization_potential\": {\n      \"revenue_potential_score\": 8.0,\n      \"growth_opportunities\": [\"Upsell higher tiers and additional integrations\", \"Expand to new enterprise verticals\", \"Offer platform extensions or APIs\", \"International expansion via channel partners\"],\n      \"monetization_risks\": [\"Sales cycle length due to enterprise complexity\", \"Customer concentration risk\", \"Competitive pricing pressure from other AI automation vendors\"]\n    },\n    \"key_insights\": [\n      \"Strong recurring revenue foundation with enterprise clients on multi-thousand dollar monthly commitments.\",\n      \"Usage-based, tiered pricing aligns well with enterprise scalability needs and monetizes customer growth.\",\n      \"Partner channel expands reach but requires investment in enablement and co-marketing.\"\n    ],\n    \"recommendations\": [\n      \"Develop mid-market offerings to diversify customer base.\",\n      \"Enhance integration ecosystem to drive upsell and stickiness.\",\n      \"Invest in partner success programs to accelerate indirect sales.\",\n      \"Monitor competitive landscape to maintain pricing power and value differentiation.\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Business Model Analyst\",\n    \"timestamp\": \"2024-06-12T17:55:31Z\"\n  }\n}"
+}

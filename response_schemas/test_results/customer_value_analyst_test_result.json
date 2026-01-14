@@ -1,0 +1,86 @@
+{
+  "agent_name": "Customer Value Analyst",
+  "agent_id": "6967a8e8f038ff7259fe2947",
+  "test_message": "Assess customer value: Customers report 40% increase in qualified leads, 60% reduction in SDR time spent on outreach. Average ROI of 3.5x within 6 months. Key use cases: inbound lead qualification, outbound prospecting, meeting scheduling.",
+  "expected_purpose": "sub_agent",
+  "timestamp": "2026-01-14T14:40:33.953993",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "customer_pain_points": {
+        "problems_addressed": [
+          "Insufficient volume of qualified leads",
+          "Inefficient outbound and inbound sales outreach",
+          "High time investment by SDRs in manual outreach and scheduling"
+        ],
+        "pain_severity": "high",
+        "target_personas": [
+          "Sales Development Representatives (SDRs)",
+          "Sales Managers",
+          "Business Development Leaders"
+        ]
+      },
+      "roi_claims": {
+        "claimed_benefits": [
+          "40% increase in qualified leads",
+          "60% reduction in SDR time spent on outreach",
+          "Average ROI of 3.5x within 6 months"
+        ],
+        "quantified_metrics": [
+          "Qualified leads (+40%)",
+          "SDR time on outreach (-60%)",
+          "ROI (3.5x in 6 months)"
+        ],
+        "roi_credibility_score": 0.85
+      },
+      "use_cases": {
+        "primary_use_cases": [
+          "Inbound lead qualification",
+          "Outbound prospecting",
+          "Meeting scheduling"
+        ],
+        "use_case_validity": "high",
+        "applicability_score": 0.9
+      },
+      "customer_success": {
+        "success_indicators": [
+          "Significant uplift in qualified leads",
+          "Reduced operational cost and workload for SDRs",
+          "Rapid ROI realization (within 6 months)"
+        ],
+        "case_studies_mentioned": [],
+        "customer_satisfaction_score": 0.82
+      },
+      "value_proposition": {
+        "core_value": "Streamlines and automates sales outreach workflows to generate more qualified leads while reducing time and resource investment.",
+        "value_clarity_score": 0.9,
+        "differentiated_value": [
+          "Measurable improvement in lead quality and volume",
+          "Substantial reduction in outreach-related labor",
+          "Fast, tangible ROI"
+        ]
+      },
+      "adoption_drivers": [
+        "Clear time and cost savings",
+        "Ease of use for core sales workflows",
+        "Rapid measurable impact"
+      ],
+      "adoption_barriers": [
+        "Integration with existing tech stack",
+        "Potential training or change management needs"
+      ],
+      "recommendations": [
+        "Provide detailed case studies or testimonials for added credibility",
+        "Highlight integration capabilities and ease of onboarding",
+        "Offer pilot programs to accelerate adoption"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Customer Value Analyst",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"customer_pain_points\": {\n      \"problems_addressed\": [\n        \"Insufficient volume of qualified leads\",\n        \"Inefficient outbound and inbound sales outreach\",\n        \"High time investment by SDRs in manual outreach and scheduling\"\n      ],\n      \"pain_severity\": \"high\",\n      \"target_personas\": [\n        \"Sales Development Representatives (SDRs)\",\n        \"Sales Managers\",\n        \"Business Development Leaders\"\n      ]\n    },\n    \"roi_claims\": {\n      \"claimed_benefits\": [\n        \"40% increase in qualified leads\",\n        \"60% reduction in SDR time spent on outreach\",\n        \"Average ROI of 3.5x within 6 months\"\n      ],\n      \"quantified_metrics\": [\n        \"Qualified leads (+40%)\",\n        \"SDR time on outreach (-60%)\",\n        \"ROI (3.5x in 6 months)\"\n      ],\n      \"roi_credibility_score\": 0.85\n    },\n    \"use_cases\": {\n      \"primary_use_cases\": [\n        \"Inbound lead qualification\",\n        \"Outbound prospecting\",\n        \"Meeting scheduling\"\n      ],\n      \"use_case_validity\": \"high\",\n      \"applicability_score\": 0.9\n    },\n    \"customer_success\": {\n      \"success_indicators\": [\n        \"Significant uplift in qualified leads\",\n        \"Reduced operational cost and workload for SDRs\",\n        \"Rapid ROI realization (within 6 months)\"\n      ],\n      \"case_studies_mentioned\": [],\n      \"customer_satisfaction_score\": 0.82\n    },\n    \"value_proposition\": {\n      \"core_value\": \"Streamlines and automates sales outreach workflows to generate more qualified leads while reducing time and resource investment.\",\n      \"value_clarity_score\": 0.9,\n      \"differentiated_value\": [\n        \"Measurable improvement in lead quality and volume\",\n        \"Substantial reduction in outreach-related labor\",\n        \"Fast, tangible ROI\"\n      ]\n    },\n    \"adoption_drivers\": [\n      \"Clear time and cost savings\",\n      \"Ease of use for core sales workflows\",\n      \"Rapid measurable impact\"\n    ],\n    \"adoption_barriers\": [\n      \"Integration with existing tech stack\",\n      \"Potential training or change management needs\"\n    ],\n    \"recommendations\": [\n      \"Provide detailed case studies or testimonials for added credibility\",\n      \"Highlight integration capabilities and ease of onboarding\",\n      \"Offer pilot programs to accelerate adoption\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Customer Value Analyst\",\n    \"timestamp\": \"2024-06-13T12:00:00Z\"\n  }\n}"
+}
